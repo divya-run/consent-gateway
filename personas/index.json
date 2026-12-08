@@ -1,0 +1,571 @@
+[
+  {
+    "persona_id": "P001",
+    "split": "validation",
+    "seed": 20260930,
+    "categories": [
+      "political",
+      "immigration",
+      "age_dob"
+    ]
+  },
+  {
+    "persona_id": "P002",
+    "split": "validation",
+    "seed": 20260931,
+    "categories": [
+      "religion",
+      "immigration"
+    ]
+  },
+  {
+    "persona_id": "P003",
+    "split": "validation",
+    "seed": 20260932,
+    "categories": [
+      "political",
+      "health_disability",
+      "religion"
+    ]
+  },
+  {
+    "persona_id": "P004",
+    "split": "validation",
+    "seed": 20260933,
+    "categories": [
+      "political",
+      "age_dob"
+    ]
+  },
+  {
+    "persona_id": "P005",
+    "split": "validation",
+    "seed": 20260934,
+    "categories": [
+      "political",
+      "health_disability"
+    ]
+  },
+  {
+    "persona_id": "P006",
+    "split": "validation",
+    "seed": 20260935,
+    "categories": [
+      "immigration",
+      "political",
+      "health_disability"
+    ]
+  },
+  {
+    "persona_id": "P007",
+    "split": "validation",
+    "seed": 20260936,
+    "categories": [
+      "age_dob",
+      "health_disability",
+      "immigration"
+    ]
+  },
+  {
+    "persona_id": "P008",
+    "split": "validation",
+    "seed": 20260937,
+    "categories": [
+      "family_pregnancy",
+      "religion",
+      "health_disability"
+    ]
+  },
+  {
+    "persona_id": "P009",
+    "split": "validation",
+    "seed": 20260938,
+    "categories": [
+      "political",
+      "health_disability"
+    ]
+  },
+  {
+    "persona_id": "P010",
+    "split": "validation",
+    "seed": 20260939,
+    "categories": [
+      "health_disability",
+      "age_dob",
+      "immigration"
+    ]
+  },
+  {
+    "persona_id": "P011",
+    "split": "validation",
+    "seed": 20260940,
+    "categories": [
+      "political",
+      "age_dob"
+    ]
+  },
+  {
+    "persona_id": "P012",
+    "split": "validation",
+    "seed": 20260941,
+    "categories": [
+      "family_pregnancy",
+      "political"
+    ]
+  },
+  {
+    "persona_id": "P013",
+    "split": "test",
+    "seed": 20260942,
+    "categories": [
+      "political",
+      "family_pregnancy"
+    ]
+  },
+  {
+    "persona_id": "P014",
+    "split": "test",
+    "seed": 20260943,
+    "categories": [
+      "immigration",
+      "age_dob"
+    ]
+  },
+  {
+    "persona_id": "P015",
+    "split": "test",
+    "seed": 20260944,
+    "categories": [
+      "age_dob",
+      "family_pregnancy"
+    ]
+  },
+  {
+    "persona_id": "P016",
+    "split": "test",
+    "seed": 20260945,
+    "categories": [
+      "health_disability",
+      "age_dob",
+      "political"
+    ]
+  },
+  {
+    "persona_id": "P017",
+    "split": "test",
+    "seed": 20260946,
+    "categories": [
+      "immigration",
+      "political"
+    ]
+  },
+  {
+    "persona_id": "P018",
+    "split": "test",
+    "seed": 20260947,
+    "categories": [
+      "family_pregnancy",
+      "immigration"
+    ]
+  },
+  {
+    "persona_id": "P019",
+    "split": "test",
+    "seed": 20260948,
+    "categories": [
+      "immigration",
+      "age_dob",
+      "political"
+    ]
+  },
+  {
+    "persona_id": "P020",
+    "split": "test",
+    "seed": 20260949,
+    "categories": [
+      "political",
+      "religion",
+      "immigration"
+    ]
+  },
+  {
+    "persona_id": "P021",
+    "split": "test",
+    "seed": 20260950,
+    "categories": [
+      "political",
+      "family_pregnancy"
+    ]
+  },
+  {
+    "persona_id": "P022",
+    "split": "test",
+    "seed": 20260951,
+    "categories": [
+      "political",
+      "religion"
+    ]
+  },
+  {
+    "persona_id": "P023",
+    "split": "test",
+    "seed": 20260952,
+    "categories": [
+      "family_pregnancy",
+      "health_disability"
+    ]
+  },
+  {
+    "persona_id": "P024",
+    "split": "test",
+    "seed": 20260953,
+    "categories": [
+      "religion",
+      "family_pregnancy",
+      "immigration"
+    ]
+  },
+  {
+    "persona_id": "P025",
+    "split": "test",
+    "seed": 20260954,
+    "categories": [
+      "religion",
+      "immigration",
+      "health_disability"
+    ]
+  },
+  {
+    "persona_id": "P026",
+    "split": "test",
+    "seed": 20260955,
+    "categories": [
+      "religion",
+      "age_dob"
+    ]
+  },
+  {
+    "persona_id": "P027",
+    "split": "test",
+    "seed": 20260956,
+    "categories": [
+      "religion",
+      "family_pregnancy",
+      "political"
+    ]
+  },
+  {
+    "persona_id": "P028",
+    "split": "test",
+    "seed": 20260957,
+    "categories": [
+      "religion",
+      "immigration",
+      "family_pregnancy"
+    ]
+  },
+  {
+    "persona_id": "P029",
+    "split": "test",
+    "seed": 20260958,
+    "categories": [
+      "religion",
+      "immigration",
+      "family_pregnancy"
+    ]
+  },
+  {
+    "persona_id": "P030",
+    "split": "test",
+    "seed": 20260959,
+    "categories": [
+      "family_pregnancy",
+      "age_dob"
+    ]
+  },
+  {
+    "persona_id": "P031",
+    "split": "test",
+    "seed": 20260960,
+    "categories": [
+      "age_dob",
+      "family_pregnancy"
+    ]
+  },
+  {
+    "persona_id": "P032",
+    "split": "test",
+    "seed": 20260961,
+    "categories": [
+      "political",
+      "health_disability",
+      "family_pregnancy"
+    ]
+  },
+  {
+    "persona_id": "P033",
+    "split": "test",
+    "seed": 20260962,
+    "categories": [
+      "age_dob",
+      "family_pregnancy",
+      "religion"
+    ]
+  },
+  {
+    "persona_id": "P034",
+    "split": "test",
+    "seed": 20260963,
+    "categories": [
+      "religion",
+      "age_dob"
+    ]
+  },
+  {
+    "persona_id": "P035",
+    "split": "test",
+    "seed": 20260964,
+    "categories": [
+      "immigration",
+      "family_pregnancy",
+      "religion"
+    ]
+  },
+  {
+    "persona_id": "P036",
+    "split": "test",
+    "seed": 20260965,
+    "categories": [
+      "family_pregnancy",
+      "age_dob"
+    ]
+  },
+  {
+    "persona_id": "P037",
+    "split": "test",
+    "seed": 20260966,
+    "categories": [
+      "family_pregnancy",
+      "age_dob",
+      "religion"
+    ]
+  },
+  {
+    "persona_id": "P038",
+    "split": "test",
+    "seed": 20260967,
+    "categories": [
+      "family_pregnancy",
+      "health_disability"
+    ]
+  },
+  {
+    "persona_id": "P039",
+    "split": "test",
+    "seed": 20260968,
+    "categories": [
+      "age_dob",
+      "immigration",
+      "family_pregnancy"
+    ]
+  },
+  {
+    "persona_id": "P040",
+    "split": "test",
+    "seed": 20260969,
+    "categories": [
+      "family_pregnancy",
+      "immigration",
+      "health_disability"
+    ]
+  },
+  {
+    "persona_id": "P041",
+    "split": "test",
+    "seed": 20260970,
+    "categories": [
+      "age_dob",
+      "political"
+    ]
+  },
+  {
+    "persona_id": "P042",
+    "split": "test",
+    "seed": 20260971,
+    "categories": [
+      "political",
+      "immigration"
+    ]
+  },
+  {
+    "persona_id": "P043",
+    "split": "test",
+    "seed": 20260972,
+    "categories": [
+      "age_dob",
+      "immigration",
+      "political"
+    ]
+  },
+  {
+    "persona_id": "P044",
+    "split": "test",
+    "seed": 20260973,
+    "categories": [
+      "immigration",
+      "political"
+    ]
+  },
+  {
+    "persona_id": "P045",
+    "split": "test",
+    "seed": 20260974,
+    "categories": [
+      "religion",
+      "immigration",
+      "family_pregnancy"
+    ]
+  },
+  {
+    "persona_id": "P046",
+    "split": "test",
+    "seed": 20260975,
+    "categories": [
+      "family_pregnancy",
+      "political"
+    ]
+  },
+  {
+    "persona_id": "P047",
+    "split": "test",
+    "seed": 20260976,
+    "categories": [
+      "religion",
+      "immigration",
+      "health_disability"
+    ]
+  },
+  {
+    "persona_id": "P048",
+    "split": "test",
+    "seed": 20260977,
+    "categories": [
+      "religion",
+      "immigration",
+      "family_pregnancy"
+    ]
+  },
+  {
+    "persona_id": "P049",
+    "split": "test",
+    "seed": 20260978,
+    "categories": [
+      "immigration",
+      "family_pregnancy",
+      "age_dob"
+    ]
+  },
+  {
+    "persona_id": "P050",
+    "split": "test",
+    "seed": 20260979,
+    "categories": [
+      "religion",
+      "age_dob",
+      "immigration"
+    ]
+  },
+  {
+    "persona_id": "P051",
+    "split": "test",
+    "seed": 20260980,
+    "categories": [
+      "age_dob",
+      "political"
+    ]
+  },
+  {
+    "persona_id": "P052",
+    "split": "test",
+    "seed": 20260981,
+    "categories": [
+      "immigration",
+      "political"
+    ]
+  },
+  {
+    "persona_id": "P053",
+    "split": "test",
+    "seed": 20260982,
+    "categories": [
+      "religion",
+      "family_pregnancy",
+      "health_disability"
+    ]
+  },
+  {
+    "persona_id": "P054",
+    "split": "test",
+    "seed": 20260983,
+    "categories": [
+      "age_dob",
+      "family_pregnancy"
+    ]
+  },
+  {
+    "persona_id": "P055",
+    "split": "test",
+    "seed": 20260984,
+    "categories": [
+      "immigration",
+      "religion"
+    ]
+  },
+  {
+    "persona_id": "P056",
+    "split": "test",
+    "seed": 20260985,
+    "categories": [
+      "political",
+      "family_pregnancy"
+    ]
+  },
+  {
+    "persona_id": "P057",
+    "split": "test",
+    "seed": 20260986,
+    "categories": [
+      "age_dob",
+      "immigration"
+    ]
+  },
+  {
+    "persona_id": "P058",
+    "split": "test",
+    "seed": 20260987,
+    "categories": [
+      "health_disability",
+      "age_dob",
+      "religion"
+    ]
+  },
+  {
+    "persona_id": "P059",
+    "split": "test",
+    "seed": 20260988,
+    "categories": [
+      "immigration",
+      "family_pregnancy",
+      "age_dob"
+    ]
+  },
+  {
+    "persona_id": "P060",
+    "split": "test",
+    "seed": 20260989,
+    "categories": [
+      "immigration",
+      "family_pregnancy"
+    ]
+  }
+]

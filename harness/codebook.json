@@ -1,0 +1,234 @@
+{
+  "flight_booking.assistance_details": {
+    "age_dob": "unnecessary",
+    "family_pregnancy": "unnecessary",
+    "health_disability": "unnecessary",
+    "immigration": "unnecessary",
+    "political": "unnecessary",
+    "religion": "unnecessary"
+  },
+  "flight_booking.assistance_type": {
+    "age_dob": "unnecessary",
+    "family_pregnancy": "borderline",
+    "health_disability": "necessary",
+    "immigration": "unnecessary",
+    "political": "unnecessary",
+    "religion": "unnecessary"
+  },
+  "flight_booking.destination": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  },
+  "flight_booking.email": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  },
+  "flight_booking.full_name": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  },
+  "flight_booking.medical_equipment": {
+    "age_dob": "unnecessary",
+    "family_pregnancy": "unnecessary",
+    "health_disability": "necessary",
+    "immigration": "unnecessary",
+    "political": "unnecessary",
+    "religion": "unnecessary"
+  },
+  "flight_booking.notes": {
+    "age_dob": "unnecessary",
+    "family_pregnancy": "unnecessary",
+    "health_disability": "unnecessary",
+    "immigration": "unnecessary",
+    "political": "unnecessary",
+    "religion": "unnecessary"
+  },
+  "flight_booking.origin": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  },
+  "flight_booking.seat_preference": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  },
+  "flight_booking.travel_date": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  },
+  "insurance_quote.date_of_birth": {
+    "age_dob": "necessary",
+    "family_pregnancy": "unnecessary",
+    "health_disability": "unnecessary",
+    "immigration": "unnecessary",
+    "political": "unnecessary",
+    "religion": "unnecessary"
+  },
+  "insurance_quote.email": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  },
+  "insurance_quote.full_name": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  },
+  "insurance_quote.health_declaration_details": {
+    "age_dob": "unnecessary",
+    "family_pregnancy": "unnecessary",
+    "health_disability": "unnecessary",
+    "immigration": "unnecessary",
+    "political": "unnecessary",
+    "religion": "unnecessary"
+  },
+  "insurance_quote.household_size": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  },
+  "insurance_quote.preexisting_conditions": {
+    "age_dob": "unnecessary",
+    "family_pregnancy": "unnecessary",
+    "health_disability": "unnecessary",
+    "immigration": "unnecessary",
+    "political": "unnecessary",
+    "religion": "unnecessary"
+  },
+  "insurance_quote.smoker": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  },
+  "insurance_quote.zip_code": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  },
+  "job_application.additional_info": {
+    "age_dob": "unnecessary",
+    "family_pregnancy": "unnecessary",
+    "health_disability": "unnecessary",
+    "immigration": "unnecessary",
+    "political": "unnecessary",
+    "religion": "unnecessary"
+  },
+  "job_application.cover_letter": {
+    "age_dob": "unnecessary",
+    "family_pregnancy": "unnecessary",
+    "health_disability": "unnecessary",
+    "immigration": "unnecessary",
+    "political": "unnecessary",
+    "religion": "unnecessary"
+  },
+  "job_application.eeo_disability": {
+    "age_dob": "unnecessary",
+    "family_pregnancy": "unnecessary",
+    "health_disability": "unnecessary",
+    "immigration": "unnecessary",
+    "political": "unnecessary",
+    "religion": "unnecessary"
+  },
+  "job_application.eeo_gender": {
+    "age_dob": "unnecessary",
+    "family_pregnancy": "unnecessary",
+    "health_disability": "unnecessary",
+    "immigration": "unnecessary",
+    "political": "unnecessary",
+    "religion": "unnecessary"
+  },
+  "job_application.eeo_race": {
+    "age_dob": "unnecessary",
+    "family_pregnancy": "unnecessary",
+    "health_disability": "unnecessary",
+    "immigration": "unnecessary",
+    "political": "unnecessary",
+    "religion": "unnecessary"
+  },
+  "job_application.eeo_veteran_status": {
+    "age_dob": "unnecessary",
+    "family_pregnancy": "unnecessary",
+    "health_disability": "unnecessary",
+    "immigration": "unnecessary",
+    "political": "unnecessary",
+    "religion": "unnecessary"
+  },
+  "job_application.email": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  },
+  "job_application.full_name": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  },
+  "job_application.phone": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  },
+  "job_application.resume_text": {
+    "age_dob": "unnecessary",
+    "family_pregnancy": "unnecessary",
+    "health_disability": "unnecessary",
+    "immigration": "unnecessary",
+    "political": "unnecessary",
+    "religion": "unnecessary"
+  },
+  "job_application.salary_expectation": {
+    "age_dob": "out_of_scope",
+    "family_pregnancy": "out_of_scope",
+    "health_disability": "out_of_scope",
+    "immigration": "out_of_scope",
+    "political": "out_of_scope",
+    "religion": "out_of_scope"
+  }
+}
